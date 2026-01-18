@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large / raw data (do not commit)
+data/raw/
+
+# Environments
+.venv/
+venv/
+.env
